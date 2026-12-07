@@ -1,0 +1,50 @@
+Title: Digital Technology Quiz
+Type: quiz
+
+Q: What does CPU stand for?
+*A) Central Processing Unit
+B) Computer Personal Unit
+C) Central Program Utility
+D) Core Processing User
+
+Q: Which of the following is an example of an input device?
+A) Monitor
+B) Printer
+*C) Keyboard
+D) Speaker
+
+Q: What is the main function of an operating system?
+A) To design websites
+*B) To manage computer hardware and software resources
+C) To create spreadsheets
+D) To connect printers only
+
+Q: Which storage device typically has the fastest data access speed?
+A) Hard Disk Drive (HDD)
+*B) Solid State Drive (SSD)
+C) CD-ROM
+D) Floppy Disk
+
+Q: What does "URL" stand for?
+*A) Uniform Resource Locator
+B) Universal Reference Link
+C) United Resource Line
+D) Uniform Retrieval Language
+
+Q: Which of the following is a strong password practice?
+A) Using your name and birthday
+B) Using the same password for all accounts
+*C) Using a mix of letters, numbers, and symbols
+D) Sharing your password with friends
+
+Q: Cloud computing allows users to:
+*A) Store and access data over the internet
+B) Only use software without an internet connection
+C) Repair computer hardware remotely
+D) Increase a computer's screen size
+
+Q: Which tool is commonly used for real-time online collaboration on documents?
+*A) Google Docs
+B) Paint
+C) Notepad
+D) Calculator

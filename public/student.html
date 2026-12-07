@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Classroom Session</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="student-wrap">
+    <header class="student-header">
+      <div class="badge">Student Portal</div>
+      <h1>Join Classroom Session</h1>
+      <p>Enter the session code provided by your teacher to participate in the quiz or poll.</p>
+    </header>
+
+    <div class="student-card">
+      <div id="joinPanel">
+        <div class="section-title">Session Access</div>
+        <div class="row field-group">
+          <div>
+            <label for="codeInput">Session code</label>
+            <input id="codeInput" type="text" placeholder="e.g. ABC123" maxlength="10" style="text-transform: uppercase; letter-spacing: 0.06em;" />
+          </div>
+          <div>
+            <label for="nameInput">Your name</label>
+            <input id="nameInput" type="text" placeholder="Enter your name" maxlength="40" />
+          </div>
+        </div>
+        <div class="actions">
+          <button id="joinBtn" class="primary" type="button">Join Session</button>
+        </div>
+        <p id="joinMsg" class="small mt-8"></p>
+      </div>
+
+      <div id="sessionPanel" class="hidden">
+        <div class="topline">
+          <div>
+            <div class="small" style="text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700;">Active Session</div>
+            <div id="sessionTitle" class="session-title"></div>
+            <div class="session-code-label">Session code: <strong id="sessionCodeLabel"></strong></div>
+          </div>
+          <div style="text-align:right;">
+            <div id="statusPill" class="status lobby">LOBBY</div>
+          </div>
+        </div>
+
+        <div id="waitingBox" class="notice">
+          Waiting for the teacher to launch the next question. Please keep this page open.
+        </div>
+
+        <div id="questionBox" class="hidden">
+          <div class="question-meta small" id="questionProgress"></div>
+          <h2 id="questionText" class="question-text"></h2>
+          <div id="optionsContainer"></div>
+          <div class="actions">
+            <button id="submitBtn" class="primary" type="button">Submit Answer</button>
+          </div>
+          <p id="answerMsg" class="small mt-8"></p>
+        </div>
+
+        <div id="endedBox" class="hidden notice success mt-16">
+          This session has ended. Thank you for your participation.
+        </div>
+
+        <div id="outcomeBox" class="hidden mt-16"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/student.js"></script>
+</body>
+</html>
